@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9c6e664f78db6cf4ea442f2a32ce0257, type: 3}
+  m_Name: 07_Swamp
+  m_EditorClassIdentifier: Assembly-CSharp::HexData
+  hexName: Swamp
+  type: 7
+  terrainSprites:
+  - {fileID: 21300000, guid: e2ea04d2632f1a44aa9b43a64b3ca1f1, type: 3}
+  - {fileID: 21300000, guid: 6b2570389ba44cbf810788650dfb3585, type: 3}
+  - {fileID: 21300000, guid: 92b10221abac45b2b7b9cd800cee169d, type: 3}
+  forestSprites:
+  - {fileID: 21300000, guid: 264ce0dda407e2043920265734e8f587, type: 3}
+  - {fileID: 21300000, guid: a7235bed4b384d62887e20c09e82f4ba, type: 3}
+  - {fileID: 21300000, guid: 90de137c904940d3a2ea162b9e78a4f0, type: 3}
+  resourceYield: 0200000000000000000000000000000002000000030000000100000000000000
+  moveCost: 2

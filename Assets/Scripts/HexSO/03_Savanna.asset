@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9c6e664f78db6cf4ea442f2a32ce0257, type: 3}
+  m_Name: 03_Savanna
+  m_EditorClassIdentifier: Assembly-CSharp::HexData
+  hexName: Savanna
+  type: 3
+  terrainSprites:
+  - {fileID: 21300000, guid: 969b64557bf4e61408d0e0564691e3f2, type: 3}
+  - {fileID: 21300000, guid: 90ec08bf05fa4d4b9788deea79556fa3, type: 3}
+  - {fileID: 21300000, guid: 616ad3f760364e33a067e0f1631ddbda, type: 3}
+  forestSprites:
+  - {fileID: 21300000, guid: cf031a0bd59bb3a45b1681163e953425, type: 3}
+  - {fileID: 21300000, guid: 7e11220ab9f1424fa09e9cc628e5fc1a, type: 3}
+  - {fileID: 21300000, guid: d5c21ee961ea44b1aedf583dcdac83ba, type: 3}
+  resourceYield: 0300000005000000000000000000000003000000030000000000000000000000
+  moveCost: 1

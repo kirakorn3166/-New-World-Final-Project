@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9c6e664f78db6cf4ea442f2a32ce0257, type: 3}
+  m_Name: 10_Mountain
+  m_EditorClassIdentifier: Assembly-CSharp::HexData
+  hexName: Mountains
+  type: 10
+  terrainSprites:
+  - {fileID: 21300000, guid: e88dda7d6dd50e345b1debadfd3a6014, type: 3}
+  - {fileID: 21300000, guid: 03f755a752f1490ab7a4b78c14a1833a, type: 3}
+  - {fileID: 21300000, guid: 03b22a60612f4973afcebfcc4cf7a95a, type: 3}
+  - {fileID: 21300000, guid: 87eead7c93404f7a8f0d894b6f9f8a81, type: 3}
+  - {fileID: 21300000, guid: d7624fc9e2a5443abd81b216f3befc50, type: 3}
+  forestSprites: []
+  resourceYield: 0000000000000000000000000000000000000000000000000300000003000000
+  moveCost: 3

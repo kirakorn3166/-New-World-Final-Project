@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 429d88d3deb48ff488420610fa895bd1, type: 3}
+  m_Name: Maya
+  m_EditorClassIdentifier: Assembly-CSharp::FactionData
+  nation: 11
+  isEuropean: 0
+  flagIcon: {fileID: 21300000, guid: 95bb0cf038487c74ea88981b27f17f60, type: 3}
+  shieldIcon: {fileID: 1122698932520906353, guid: edb7b096982b6604a836f233d8458682, type: 3}
+  unitIcon: {fileID: 0}
+  townIcon: {fileID: 21300000, guid: abee968a8121ac844a9e7f3f00130d4d, type: 3}
+  isTropicalNatives: 1
+  leaderSprite: {fileID: 21300000, guid: 96fabacc3b6d47689f6699080beab227, type: 3}
