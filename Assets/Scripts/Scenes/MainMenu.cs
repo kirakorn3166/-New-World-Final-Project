@@ -1,4 +1,4 @@
-﻿using TMPro;
+using TMPro;
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.InputSystem;
@@ -139,9 +139,14 @@ public class MainMenu : MonoBehaviour
     {
         foreach(Transform child in transform) child.gameObject.SetActive(false);
         stage=ChartUI.Rect(transform,"New World",0,0,1920,1080);
-        var title=ChartUI.Label(stage,"NEW WORLD",18,362,1030,119,ChartUI.Ink);
+        var title=ChartUI.Label(stage,"NEW WORLD",0,378,1200,116,ChartUI.Ivory);
+        ChartUI.Rule(stage,285,675);
+        var shade=title.gameObject.AddComponent<UnityEngine.UI.Shadow>();
+        shade.effectDistance=new Vector2(2,-4);
+        shade.effectColor=new Color32(3,14,30,175);
+        backdrop=GameObject.Find("Background")?.GetComponent<SpriteRenderer>();
         title.fontStyle=FontStyles.Bold;
-        title.characterSpacing=3;
+        title.characterSpacing=7;
         home=Page("AGE OF DISCOVERY");
         ChartUI.Action(home,"New Game",0,98,406,LoadNextScene,true);
         ChartUI.Action(home,"How to Play",0,3,406,()=>Show(guide));
@@ -166,9 +171,17 @@ public class MainMenu : MonoBehaviour
         Update();
     }
 
+    SpriteRenderer backdrop;
     void Update()
     {
         var size=((RectTransform)transform).rect.size;
+        if(backdrop && backdrop.sprite && Camera.main)
+        {
+            var camera=Camera.main;
+            var bounds=backdrop.sprite.bounds.size;
+            float scale=2f*camera.orthographicSize*Mathf.Max(camera.aspect/bounds.x,1f/bounds.y);
+            backdrop.transform.localScale=new Vector3(scale,scale,1);
+        }
         stage.localScale=Vector3.one*Mathf.Min(size.x/1920,size.y/1080);
         if(Keyboard.current?.escapeKey.wasPressedThisFrame==true && current!=home) Show(home);
     }
